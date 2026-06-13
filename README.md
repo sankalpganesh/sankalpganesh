@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Sankalp Ganesh
 
-<!--
-**sankalpganesh/sankalpganesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics and Instrumentation Engineer
 
-Here are some ideas to get you started:
+Interested in:
+- Embedded Systems
+- Digital Signal Processing
+- IoT
+- Machine Learning
+- Industrial Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects:
+- Embedded Acoustic Camera for Real-Time Sound Source Localization
+- AI Powered Intruder Detection System
+- Braille Clock for Visually Impaired
+- Pain Level Classification using CNN
+
+Currently learning:
+- German Language
+- Embedded Linux
+- Advanced DSP
